@@ -63887,6 +63887,78 @@
 		(layer "Edge.Cuts")
 		(uuid "ed67b417-c8a3-44ab-9325-6276ef1991d0")
 	)
+	(gr_text "\nkeyboard\n"
+		(at 63.4 80.32 0)
+		(layer "F.SilkS")
+		(uuid "9a548057-6c1b-488a-adae-5754aa25380e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "\nkeyboard\n"
+		(at 82.56 80.24 0)
+		(layer "F.SilkS")
+		(uuid "845b16e5-c024-497b-a94e-8adf2a76da63")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "\nkeyboard\n"
+		(at 101.72 80.49 0)
+		(layer "F.SilkS")
+		(uuid "9d6f88c0-780b-4e43-b875-d1759e237451")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "\nkeyboard\n"
+		(at 257.83 42.49 0)
+		(layer "F.SilkS")
+		(uuid "68d3402f-5dcc-4b9c-a4f4-a8cddcba4a1b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "\nkeyboard\n"
+		(at 276.99 42.41 0)
+		(layer "F.SilkS")
+		(uuid "3b9e157d-e272-4d3c-82b4-017ed4297a30")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "\nkeyboard\n"
+		(at 296.15 42.66 0)
+		(layer "F.SilkS")
+		(uuid "e0ac26a6-d016-4caa-86c4-123e86245e90")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
 	(segment
 		(start 267.925485 78.363518)
 		(end 267.925485 62.383219)
