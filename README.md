@@ -1,6 +1,8 @@
 # Keyboard
 
-<img width="901" height="396" alt="Screenshot 2026-11-17 000537" src="https://github.com/user-attachments/assets/6cb96eb1-c60d-4b65-8bd9-a84dfccb951e" />
+<img width="1163" height="710" alt="Screenshot 2026-12-14 174422" src="https://github.com/user-attachments/assets/38c8407e-8951-48e5-b8ef-8081b78db710" />
+<img width="1302" height="601" alt="Screenshot 2026-12-14 174354" src="https://github.com/user-attachments/assets/6a8fdc4b-065e-4716-8710-7c5108d8fd44" />
+
 
 I made a custom 60% layout keyboard which has per swich diode for ghosting protection and it has hotswaps So that we can change the switches anytime as per our wich . The MCU is based on STM32F072CBT6 and we have designed the circuit using  a custom chip to save space (instread of a module). PCB was designed in Kicad and CAD was made in Fusion.
 
