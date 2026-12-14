@@ -12,6 +12,10 @@ I made a custom 60% layout keyboard which has per swich diode for ghosting prote
 - uses diodes for ghosting prevention
 
 
+### Built  Instructions
+
+The built for the keyboard is very simple  first add the PCB to the base layer print and screw all the connector then onto the top layer print add all the switches onto it then add the stabalizer to the pcb and at the end before closing the case connect the USB-C of the keyboard to the Laptop/PC and using cube ide upload the code onto the keyboard and press the reset butttom on the keyboard. after that the firmware will be uploaded on the keyboard . After that just bring everthing together and screw the top layer to the bottom layer then then add the keycap and that is it . The Keyboard is ready. 
+
 # BOM - Bill of Materials
 
 ## Components
