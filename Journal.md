@@ -12,3 +12,8 @@ So for the keyboard we will need switches , To bo specific HotSwapable switches 
 ### Few design changes
 
 So there are going to be a few design changes up onto this ptoject regarding the keyboard size. So to make it more compcact we are going to use a custom chip as MCU , something like this ![image.png](https://cdn.hackclub.com/01a1d3a1-9941-7a57-ab8c-875a67d02618/image.png)as it saves space and I am thinging of shifting to a compact 60% layout design ass well. Also the diodes that we are going to use will also be smd components. 
+
+## November 13, 2026 - 5.4 hour
+### Made the Keyboard Matrix
+
+So I started making the keyboard key matrix. So I added an diode to each switch for ghosting protection. then I started specifitying the swtiches as per the layout and made changes to there footprint size where required. I also added stabalizers for switches over 2U . then one by one I arranged the switch in the  matrix after that I rechecked it and made neccery changes andd this is how it looks at the end ![Screenshot_2026-11-13_121449.png](https://cdn.hackclub.com/01a1d3ab-1ebd-7a6a-9795-9cff98b55e5b/Screenshot_2026-11-13_121449.png) after that I routed the rows and the columns and added labels to it ![Screenshot_2026-11-13_121259.png](https://cdn.hackclub.com/01a1d3ab-c2bd-74b6-aabc-0d2f40b1a14e/Screenshot_2026-11-13_121259.png)
