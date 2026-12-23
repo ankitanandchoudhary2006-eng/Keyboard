@@ -11,6 +11,8 @@ I made a custom 60% layout keyboard which has per swich diode for ghosting prote
 - Has 60% Compact layout
 - uses diodes for ghosting prevention
 
+## NOTE
+**I transfered this project  from forge to expedition**
 
 ### Built  Instructions
 
